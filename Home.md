@@ -6,3 +6,4 @@ Possible states:
 * turn of opponent
 * win
 * lose
+* draw
