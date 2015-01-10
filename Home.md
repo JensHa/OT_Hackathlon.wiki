@@ -1,4 +1,4 @@
-Diese Repository beinhaltet das Ergebnis des Hackathlons, der Vorlesung Objekttechnologien, im Wintersemester 14/15, von Gruppe XY.
+Diese Repository beinhaltet das Ergebnis des Hackathlons, der Vorlesung Objekttechnologien, im Wintersemester 14/15, von Gruppe 6.
 Ziel unseres Projekts war es, das Spiel "TicTacToe" mehrspielerfähig und mithilfe eines REST-Webservices zu implementieren. Zusätzlich sollte ein GUI-Client erstellt werden, welcher mit dem Server kompatibel ist.
 Im Spiel selbst werden vier verschiedene Zustände unterschieden:
 1) Der Spieler ist nicht mit dem Server verbunden
